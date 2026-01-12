@@ -1,0 +1,28 @@
+# Vanna AI Core
+vanna==0.5.5
+
+# Vector Database
+chromadb==0.4.22
+
+# LLM Integration
+ollama==0.1.7
+
+# Database Drivers
+pymysql==1.1.0
+mysql-connector-python==8.3.0
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualization
+plotly==5.18.0
+kaleido==0.2.1
+
+# Utilities
+requests==2.31.0
+python-dotenv==1.0.0
