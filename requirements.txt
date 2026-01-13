@@ -1,15 +1,16 @@
 # Vanna AI Core
-vanna==0.5.5
+vanna>=2.0.0
 
 # Vector Database
 chromadb==0.4.22
 
 # LLM Integration
-ollama==0.1.7
+ollama>=0.1.8  # Version 0.6.1+ required for tools parameter support in Vanna 2.0
 
 # Database Drivers
 pymysql==1.1.0
 mysql-connector-python==8.3.0
+sqlalchemy==2.0.23
 
 # Web Framework
 flask==3.0.0
@@ -26,3 +27,4 @@ kaleido==0.2.1
 # Utilities
 requests==2.31.0
 python-dotenv==1.0.0
+openpyxl==3.1.2
